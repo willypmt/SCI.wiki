@@ -20,4 +20,5 @@ Les dimensions du MKR Wifi on pu être vérifiées et modifiées afin qu'il soit
 Le nouveau design sur OpenSCAD est adapté au dimension du MKR WIFI (connecteur USB aligné avec l'écriture WIFI de la jupe), la jupe est quasiment inchangée (suppression des bosses, ajout d'un trou), le top et logo ont été légèrement agrandis de façon à se connecter au MKR WIFI.  
 La batterie est maintenant positionnée à la verticale, il faut encore étudier le système de maintien (calage à travers une fente dans le SHIELD).
 Des rondelles isolantes (commerce ou fabrication) seront ajoutées entre le circuit imprimé et les entretoises.
-Photos disponibles dans le dossier SCAO.
+
+![Vue principale](https://github.com/willypmt/SCAO/blob/master/Assemblage_f_wifi.png)
