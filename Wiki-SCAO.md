@@ -1,16 +1,14 @@
 **1-Introduction**
 
-Lors de la première semaine (23/10), j'ai passé du temps pour une prise de connaissance du projet (exploration des Wikis, etc...), et j'ai ensuite créé un compte Github. 
-
-* Schéma fonctionnel du proto n°3 : https://raw.githubusercontent.com/AIREL46/SCAO/master/wiki/sci.png
-* Description Physique du prototype n°2 de la e-poignée : https://fablabo.net/wiki/Fichier:E-p_a.JPG https://fablabo.net/wiki/Fichier:Xl.png https://fablabo.net/wiki/Fichier:Assemblag.png
-* Description Physique du prototype n°3 de la e-poignée en version préliminaire : https://raw.githubusercontent.com/AIREL46/SCAO/master/Ping/openscad/Assemblage_f_wifi.png
+Voici le wiki complémentaire pour le prototype n°3 version 1 du projet SCAO, disponible au lien suivant :
+https://raw.githubusercontent.com/AIREL46/SCAO
+L'objectif est de concevoir et fabriquer par impression 3D le prototype au complet. Le détail de la partie mécanique est expliqué ci-dessous.
 
 **2-Objet de la mission**
 
-* Modification 3D sur OpenSCAD des composants JUPE + TOP + LOGO et de l'assemblage total comme suivant : Assemblage_f.png
+* modifications 3D sur OpenSCAD
 * Etudier le catalogue de la visserie M2 et entretoises correspondantes
-* Faire un premier essais d'impression 3D dans un Fablab ou autre (PLA ou ABS)
+* Effectuer les impressions 3D dans un Fablab (PLA)
 * Etudier les dimensions du SHIELD (en attente de la simulation du circuit imprimé)
 
 **3-Description de la mission**
