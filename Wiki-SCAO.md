@@ -32,4 +32,7 @@ Des rondelles isolantes (commerce ou fabrication) seront ajoutées entre le circ
 
 ## Nomenclature
 
-NOUV_TAB Nomenclature 10 5
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
