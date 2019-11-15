@@ -1,11 +1,11 @@
-**1-Introduction**
+# **1-Introduction**
 
 Voici le wiki complémentaire pour le prototype n°3 version 1 du projet SCAO, disponible au lien suivant :
 https://raw.githubusercontent.com/AIREL46/SCAO
 
 L'objectif est de concevoir et fabriquer par impression 3D le prototype au complet. Le détail de la partie mécanique est expliqué ci-dessous.
 
-**2-Objet de la mission**
+# **2-Objet de la mission**
 
 * Appliquer les modifications 3D sur OpenSCAD
 * Etudier le catalogue de la visserie M2 et entretoises correspondantes
@@ -14,7 +14,7 @@ L'objectif est de concevoir et fabriquer par impression 3D le prototype au compl
 * Mettre à jour la nomenclature détaillant chaque pièce
 * Effectuer les impressions 3D dans un Fablab (PLA)
 
-**3-Description de la mission**
+# **3-Description de la mission**
 
 Dans un premier temps, il faut s'équiper de matériels pour mesurer précisément (pied à coulisse numérique métrique et impérial, réglet, clés Allen, tournevis,...) ainsi que d'un multimètre et un oscilloscope pour la partie électronique, tous est disponible au Fablab Artilect. https://artilect.fr/ 
 
