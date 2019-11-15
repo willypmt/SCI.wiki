@@ -18,9 +18,12 @@ L'objectif est de concevoir et fabriquer par impression 3D le prototype au compl
 
 Dans un premier temps, il faut s'équiper de matériels pour mesurer précisément (pied à coulisse numérique métrique et impérial, réglet, clés Allen, tournevis,...) ainsi que d'un multimètre et un oscilloscope pour la partie électronique, tous est disponible au Fablab Artilect. https://artilect.fr/ 
 
-Le nouveau design sur OpenSCAD est adapté au dimension du MKR WIFI (connecteur USB aligné avec l'écriture WIFI de la jupe), la jupe est quasiment inchangée (suppression des bosses, ajout d'un trou), 
+Le nouveau design sur OpenSCAD est adapté au dimension du MKR WIFI (connecteur USB aligné avec l'écriture WIFI de la jupe). 
 ![Vue principale](https://github.com/willypmt/SCAO/blob/master/Images/Assemblage_f_wifi2.png)
-
-Le top et logo ont été légèrement agrandis de façon à se connecter au MKR WIFI. La batterie est maintenant positionnée à la verticale, il faut encore étudier le système de maintien (calage à travers une fente dans le SHIELD). 
+La jupe est quasiment inchangée (suppression des bosses, ajout d'un trou).
+![Jupe](https://github.com/willypmt/SCAO/blob/master/Images/jupe.png)
+Le top et logo ont été légèrement agrandis de façon à se connecter au MKR WIFI. 
+![Top+Logo](https://github.com/willypmt/SCAO/blob/master/Images/top.png)
+La batterie est maintenant positionnée à la verticale, il faut encore étudier le système de maintien (calage à travers une fente dans le SHIELD). 
 
 Des rondelles isolantes (commerce ou fabrication) seront ajoutées entre le circuit imprimé et les entretoises.
