@@ -29,3 +29,7 @@ Le top et logo ont été légèrement agrandis de façon à se connecter au MKR 
 La batterie est maintenant positionnée à la verticale, il faut encore étudier le système de maintien (calage à travers une fente dans le SHIELD). 
 ![Vue principale](https://github.com/willypmt/SCAO/blob/master/Images/Assemblage_f_wifi.png)
 Des rondelles isolantes (commerce ou fabrication) seront ajoutées entre le circuit imprimé et les entretoises.
+
+## Nomenclature
+
+
