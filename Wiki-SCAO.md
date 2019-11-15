@@ -18,6 +18,8 @@ L'objectif est de concevoir et fabriquer par impression 3D le prototype au compl
 
 Dans un premier temps, il faut s'équiper de matériels pour mesurer précisément (pied à coulisse numérique métrique et impérial, réglet, clés Allen, tournevis,...) ainsi que d'un multimètre et un oscilloscope pour la partie électronique, tous est disponible au Fablab Artilect. https://artilect.fr/ 
 
+## Détail du design
+
 Le nouveau design sur OpenSCAD est adapté au dimension du MKR WIFI (connecteur USB aligné avec l'écriture WIFI de la jupe). 
 ![Vue principale](https://github.com/willypmt/SCAO/blob/master/Images/Assemblage_f_wifi2.png)
 La jupe est quasiment inchangée (suppression des bosses, ajout d'un trou).
