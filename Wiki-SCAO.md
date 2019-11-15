@@ -32,7 +32,7 @@ Des rondelles isolantes (commerce ou fabrication) seront ajoutées entre le circ
 
 ## Nomenclature
 
-|Niv|Designation|Founisseur|Type|Reference|Rep|Qty|
-|---|---|---|---|---|---|---|
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+|REP|Designation|Founisseur|Type|Reference|Qty|
+|---|---|---|---|---|---|
+|1| List all new or modified files |
+|2| Show file differences that haven't been staged |
