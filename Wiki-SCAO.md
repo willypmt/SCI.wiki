@@ -34,5 +34,11 @@ Des rondelles isolantes (commerce ou fabrication) seront ajoutées entre le circ
 
 |REP|Qty|Designation|Matière|Founisseur|Reference|
 |---|---|---|---|---|---|
-|1|1|Couvercle|Inox|Achat||
-|2||||||
+||1|Assemblage Wifi||||
+|2|1|PCB||Achat||
+|3|1|MKR1010||Achat||
+|4|1|Batterie||Achat||
+|5|3|Entretoise hexagonale M3X10|Inox|Achat||
+|6|1|Top|PLA|Fablab||
+|7|1|Thermomètre digital||Achat|DS18B20|
+|21|1|Couvercle|Inox|Achat||
