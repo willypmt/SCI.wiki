@@ -38,7 +38,24 @@ Des rondelles isolantes (commerce ou fabrication) seront ajoutées entre le circ
 |2|1|PCB||Achat||
 |3|1|MKR1010||Achat||
 |4|1|Batterie||Achat||
-|5|3|Entretoise hexagonale M3X10|Inox|Achat||
-|6|1|Top|PLA|Fablab||
-|7|1|Thermomètre digital||Achat|DS18B20|
+|5|3|Entretoise hexagonale M3X10|Inox|Bricovis||
+|6|1|Top|PLA|Fablab|top.slt|
+|7|1|Thermomètre digital||Conrad|DS18B20|
+|8|1|Juppe|PLA|Fablab|jupe_wifi.stl|
+|9|2|Entretoise M3X4.9-8-prof=4.6|Inox|Bricovis||
+|10|1|Logo|ABS|Fablab|Logo.stl|
+|11|4|Rondelle d=3 ep=0.5||Bricovis||
+|12|1|Isolateur ep=2|ONYX|Blue Lab44|isolateur-433-v2.stl|
+|13|2|Entretoise M3X4.9-8|Inox|Bricovis||
+|14|8|Vis à tête ronde fendue M3X6|Inox|Bricovis||
+|15|4|Entretoise M3X4.9-8-prof=4.6|Inox|Bricovis||
+|16|1|Entretoise de fixation ep=10|ALU|Olivier-Usinage|ent-fixation.dxf|
+|17|1|thermomètre digital||Conrad|DS18B20|
+|18|1|Vis à tête hexagonale creuse M4 - 4 (thermomètre digital)||Bricovis|STHCPLA04/004NO|
+|19|1|Connexion "masse mécanique"||Magasin||
+|20|1|Vis à tête hexagonale creuse M4 - 4 (masse mécanique)||Bricovis|STHCPLA04/004NO|
 |21|1|Couvercle|Inox|Achat||
+|22|4|Entretoise M2X***-8|***|Achat||
+|23|4|Entretoise M2X***-10|***|Achat||
+|24|8|Vis M2x6|***|Achat||
+|25|12|Rondelle M2|PLA|Fablab||
