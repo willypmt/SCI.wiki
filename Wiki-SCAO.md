@@ -32,7 +32,7 @@ Des rondelles isolantes (commerce ou fabrication) seront ajoutées entre le circ
 
 ## Nomenclature
 
-|REP|Designation|Founisseur|Type|Reference|Qty|
+|REP|Qty|Designation|Matière|Founisseur|Reference|
 |---|---|---|---|---|---|
-|1| List all new or modified files |
-|2| Show file differences that haven't been staged |
+|1|1|Couvercle|Inox|Achat||
+|2||||||
