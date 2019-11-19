@@ -38,24 +38,21 @@ Des rondelles isolantes (commerce ou fabrication) seront ajoutées entre le circ
 |2|1|PCB||Achat||
 |3|1|MKR1010||Achat||
 |4|1|Batterie|LiPo|Conrad|1890528|
-|5|3|Entretoise hexagonale M3X10|Inox|Bricovis||
+|5|3|Entretoise hexagonale M3x8|Acier zingué|Bricovis|ENTH03/008FFZN|
 |6|1|Top|PLA|Fablab|top.slt|
 |7|1|Logo|ABS|Fablab|Logo.stl|
 |8|1|Juppe|PLA|Fablab|jupe_wifi.stl|
-|9| | | | | |
-|10| | | | | |
+|9|8|Vis CHC M2x6|Inox A2|Bricovis|TCHC02/006A2EF|
+|10|12|Rondelle M2|PLA|Fablab||
 |11|4|Rondelle d=3 ep=0.5|Acier zingué|Bricovis|RONM03ZN|
 |12|1|Isolateur ep=2|ONYX|Blue Lab44|isolateur-433-v2.stl|
-|13|2|Entretoise M3X4.9-8|Acier zingué|Bricovis|ENTH03/008FFZN|
+|13|2|Entretoise M3x5|Acier zingué|Bricovis|ENTH03/005FFZN|
 |14|10|Vis à tête ronde fendue M3X6|Acier zingué|Bricovis|ENTH03/008FFZN|
-|15|6|Entretoise mâle M3X4.9-8-prof=4.6|Acier zingué|Bricovis|ENTH03/008MFZN|
+|15|6|Entretoise mâle M3x5|Acier zingué|Bricovis|ENTH03/005MFZN|
 |16|1|Entretoise de fixation ep=10|ALU|Olivier-Usinage|ent-fixation.dxf|
 |17|2|thermomètre digital||Conrad|DS18B20|
 |18|2|Vis sans Tête, Empreinte Hexagonale M4-4 (thermomètre digital+masse mécanique)|Acier zingué|Bricovis|STHCPLA03/006ZN|
 |19|1|Connexion "masse mécanique"||Magasin||
-|20|1| || | |
-|21|1|Couvercle|Inox|Achat||
+|20|1|Couvercle|Inox|Achat||
+|21|4|Entretoise M2X4-10|Laiton nickelé|Bricovis|ENTH02/010FFLAINI|
 |22|4|Entretoise mâle M2X4-8|Laiton nickelé|Bricovis|ENTH02/008MFLAINI|
-|23|4|Entretoise M2X4-10|Laiton nickelé|Bricovis|ENTH02/010FFLAINI|
-|24|8|Vis CHC M2x6|Inox A2|Bricovis|TCHC02/006A2EF|
-|25|12|Rondelle M2|PLA|Fablab||
