@@ -58,3 +58,23 @@ Des rondelles isolantes (commerce ou fabrication) seront ajoutées entre le circ
 |20|1|Couvercle|Inox|Achat||
 |21|4|Entretoise M2X4-10|Laiton nickelé|Bricovis|ENTH02/010FFLAINI|
 |22|4|Entretoise mâle M2X4-8|Laiton nickelé|Bricovis|ENTH02/008MFLAINI|
+
+## Fichiers modifiés 
+
+Plans.dxf :
+* MKR1010.dxf
+* MKR1010-shield.dxf
+* a3c.dxf
+* couteau.dxf
+
+3D.scad : 
+* Assemblage_f_wifi.scad
+* dim1.scad
+* entretoise.scad
+* Equerre.scad
+* jupe_wifi.scad
+* Logo.scad
+* MKR1010.scad
+* MKR1010-shield.scad
+* top.scad
+* visserie.scad
