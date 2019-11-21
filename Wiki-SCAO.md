@@ -46,7 +46,7 @@ Les entretoises rondes seront imprimées avec un diamètre extérieur de 4mm pou
 |8|1|Juppe|PLA|Fablab|jupe_wifi.stl|
 |9|4|Vis CHC M2x30|Inox A4|Bricovis|TCHC02/030A4EF|
 |10|4|Rondelle M2|Nylon|Bricovis|RON02/005/0.3NYL|
-|11|4|Rondelle d=3 ep=0.5|Acier zingué|Bricovis|RONM03ZN|
+|11|4|Rondelle d=3 ep=0.5|Nylon|Bricovis|RON03.2/007/0.5NYL|
 |12|1|Isolateur ep=2|ONYX|Blue Lab44|isolateur-433-v2.stl|
 |13|2|Entretoise M3x5|Acier zingué|Bricovis|ENTH03/005FFZN|
 |14|10|Vis à tête ronde fendue M3X6|Acier zingué|Bricovis|ENTH03/008FFZN|
