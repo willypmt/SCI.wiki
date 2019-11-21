@@ -44,8 +44,8 @@ Les entretoises rondes seront imprimées avec un diamètre extérieur de 4mm pou
 |6|1|Top|PLA|Fablab|top.slt|
 |7|1|Logo|ABS|Fablab|Logo.stl|
 |8|1|Juppe|PLA|Fablab|jupe_wifi.stl|
-|9|8|Vis CHC M2x6|Inox A2|Bricovis|TCHC02/006A2EF|
-|10|12|Rondelle M2|PLA|Fablab||
+|9|4|Vis CHC M2x30|Inox A4|Bricovis|TCHC02/030A4EF|
+|10|4|Rondelle M2|Nylon|Bricovis|RON02/005/0.3NYL|
 |11|4|Rondelle d=3 ep=0.5|Acier zingué|Bricovis|RONM03ZN|
 |12|1|Isolateur ep=2|ONYX|Blue Lab44|isolateur-433-v2.stl|
 |13|2|Entretoise M3x5|Acier zingué|Bricovis|ENTH03/005FFZN|
@@ -56,10 +56,13 @@ Les entretoises rondes seront imprimées avec un diamètre extérieur de 4mm pou
 |18|2|Vis sans Tête, Empreinte Hexagonale M4-4 (thermomètre digital+masse mécanique)|Acier zingué|Bricovis|STHCPLA03/006ZN|
 |19|1|Connexion "masse mécanique"||Magasin||
 |20|1|Couvercle|Inox|Achat||
-|21|4|Entretoise M2X4-10|Laiton nickelé|Bricovis|ENTH02/010FFLAINI|
-|22|4|Entretoise mâle M2X4-8|Laiton nickelé|Bricovis|ENTH02/008MFLAINI|
+|21|4|Entretoise Øint=2,2 Øext=4|PLA|FABLAB|Entretoise.stl|
+|22|6|Ecrou M2|Inox A2|Bricovis|ECRHU02A2|
+|23|2|Vis CHC M2x6|Inox A2|Bricovis|TCHC02/006A2EF|
+|24|1|Equerre|PLA|FABLAB|Entretoise.stl|
+|25|1|Sangle|Elastique|Achat||
 
-## Fichiers modifiés 
+## Fichiers créés ou modifiés 
 
 Plans.dxf :
 * MKR1010.dxf
