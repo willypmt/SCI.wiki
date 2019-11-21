@@ -26,9 +26,9 @@ La jupe est quasiment inchangée (suppression des bosses, ajout d'un trou).
 ![Jupe](https://github.com/willypmt/SCAO/blob/master/Images/jupe.png)
 Le top et logo ont été légèrement agrandis de façon à se connecter au MKR WIFI. 
 ![Top+Logo](https://github.com/willypmt/SCAO/blob/master/Images/top.png)
-La batterie est maintenant positionnée à la verticale, il faut encore étudier le système de maintien (calage à travers une fente dans le SHIELD). 
+La batterie est maintenant positionnée à la verticale, le système de maintien (calage à travers une fente dans le SHIELD). 
 ![Vue principale](https://github.com/willypmt/SCAO/blob/master/Images/Assemblage_f_wifi.png)
-Des rondelles isolantes (commerce ou fabrication) seront ajoutées entre le circuit imprimé et les entretoises.
+Les entretoises rondes seront imprimées avec un diamètre extérieur de 4mm pour ne pas entrer en contact avec les connecteurs Arduino.
 
 ## Nomenclature
 
