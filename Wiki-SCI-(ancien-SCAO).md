@@ -26,7 +26,7 @@ La jupe est quasiment inchangée (suppression des bosses, ajout d'un trou).
 ![Jupe](https://github.com/willypmt/SCAO/blob/master/Images/jupe.png)
 Le top et logo ont été légèrement agrandis de façon à se connecter au MKR WIFI. 
 ![Top+Logo](https://github.com/willypmt/SCAO/blob/master/Images/top.png)
-La batterie est maintenant positionnée à la verticale, le système de maintien (calage à travers une fente dans le SHIELD). 
+La batterie est maintenant positionnée à la verticale, le système de maintien est constitué d'un calage à travers une fente dans le SHIELD et d'une équerre avec un élastique. 
 ![Vue principale](https://github.com/willypmt/SCAO/blob/master/Images/Assemblage_f_wifi.png)
 Les entretoises rondes seront imprimées avec un diamètre extérieur de 4mm pour ne pas entrer en contact avec les connecteurs Arduino.
 
@@ -44,7 +44,7 @@ Les entretoises rondes seront imprimées avec un diamètre extérieur de 4mm pou
 |6|1|Top|PLA|Fablab|top.slt|
 |7|1|Logo|ABS|Fablab|Logo.stl|
 |8|1|Juppe|PLA|Fablab|jupe_wifi.stl|
-|9|4|Vis CHC M2x30|Inox A4|Bricovis|TCHC02/030A4EF|
+|9|4|Vis TC M2x30|Inox A2|Bricovis|TC02/030A2|
 |10|4|Rondelle M2|Nylon|Bricovis|RON02/005/0.3NYL|
 |11|4|Rondelle d=3 ep=0.5|Nylon|Bricovis|RON03.2/007/0.5NYL|
 |12|1|Isolateur ep=2|ONYX|Blue Lab44|isolateur-433-v2.stl|
@@ -58,7 +58,7 @@ Les entretoises rondes seront imprimées avec un diamètre extérieur de 4mm pou
 |20|1|Couvercle|Inox|Achat||
 |21|4|Entretoise Øint=2,2 Øext=4|PLA|FABLAB|Entretoise.stl|
 |22|6|Ecrou M2|Inox A2|Bricovis|ECRHU02A2|
-|23|2|Vis CHC M2x6|Inox A2|Bricovis|TCHC02/006A2EF|
+|23|2|Vis TC M2x6|Inox A2|Bricovis|TC02/006A2|
 |24|1|Equerre|PLA|FABLAB|Entretoise.stl|
 |25|1|Sangle|Elastique|Achat||
 
