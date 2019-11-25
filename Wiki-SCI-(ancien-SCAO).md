@@ -26,7 +26,7 @@ La jupe est quasiment inchangée (suppression des bosses, ajout d'un trou).
 ![Jupe](https://github.com/willypmt/SCAO/blob/master/Images/jupe.png)
 Le top et logo ont été légèrement agrandis de façon à se connecter au MKR WIFI. 
 ![Top+Logo](https://github.com/willypmt/SCAO/blob/master/Images/top.png)
-La batterie est maintenant positionnée à la verticale, le système de maintien est constitué d'un calage à travers une fente dans le SHIELD et d'une équerre avec un collier de serrage. 
+La batterie est maintenant positionnée à la verticale sur la jupe, le système de maintien est constitué d'un calage à travers une fente dans le SHIELD et d'une équerre avec un collier de serrage. 
 ![Vue principale](https://github.com/willypmt/SCAO/blob/master/Images/Assemblage_f_wifi.png)
 Les entretoises rondes seront imprimées avec un diamètre extérieur de 4mm pour ne pas entrer en contact avec les connecteurs Arduino.
 
@@ -43,7 +43,7 @@ Les entretoises rondes seront imprimées avec un diamètre extérieur de 4mm pou
 |5|3|Entretoise hexagonale M3x8|Acier zingué|Bricovis|ENTH03/008FFZN|
 |6|1|Top|PLA|Fablab|top.slt|
 |7|1|Logo|ABS|Fablab|Logo.stl|
-|8|1|Juppe|PLA|Fablab|jupe_wifi.stl|
+|8|1|Jupe|PLA|Fablab|jupe_wifi.stl|
 |9|4|Vis TC M2x30|Inox A2|Bricovis|TC02/030A2|
 |10|4|Rondelle M2 ep=0.3|Nylon|Bricovis|RON02/005/0.3NYL|
 |11|6|Rondelle M3 ep=0.5|Nylon|Bricovis|RON03.2/007/0.5NYL|
