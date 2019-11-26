@@ -56,7 +56,7 @@ Les entretoises rondes seront imprimées avec un diamètre extérieur de 4mm pou
 |18|2|Vis sans Tête, Empreinte Hexagonale M4-4 (thermomètre digital+masse mécanique)|Acier zingué|Bricovis|STHCPLA03/006ZN|
 |19|1|Connexion "masse mécanique"||Magasin||
 |20|1|Couvercle|Inox|Achat||
-|21|4|Entretoise Øint=2,2 Øext=4|PLA|FABLAB|Entretoise.stl|
+|21|8|Entretoise Øint=2,2 Øext=4|PLA|FABLAB|Entretoise.stl|
 |22|6|Ecrou M2|Inox A2|Bricovis|ECRHU02A2|
 |23|2|Vis TC M2x6|Inox A2|Bricovis|TC02/006A2|
 |24|1|Equerre|PLA|FABLAB|Entretoise.stl|
