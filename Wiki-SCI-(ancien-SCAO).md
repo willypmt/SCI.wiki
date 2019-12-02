@@ -61,14 +61,14 @@ Les entretoises rondes seront imprimées avec un diamètre extérieur de 4mm pou
 |23|2|Vis TC M2x6|Inox A2|Bricovis|TC02/006A2|
 |24|1|Equerre|PLA|FABLAB|Entretoise.stl|
 |25|1|Collier de serrage|Nylon|Bricovis|COLSER02.6/200NYLN|
+|26|1|Câble micro USB| |Achat| |
 
 ## Fichiers créés ou modifiés 
 
 Plans.dxf :
 * MKR1010.dxf
 * MKR1010-shield.dxf
-* a3c.dxf
-* couteau.dxf
+* a3c.dxf (nouveau logo)
 
 3D.scad : 
 * Assemblage_f_wifi.scad
