@@ -8,11 +8,11 @@ L'objectif est de concevoir et fabriquer par impression 3D le prototype au compl
 # **2-Objet de la mission**
 
 * Appliquer les modifications 3D sur OpenSCAD
-* Etudier le catalogue de la visserie M2 et entretoises correspondantes
+* Etudier le catalogue de la visserie 
 * Vérifier que le système sont montable
-* Etudier les dimensions du SHIELD (en attente de la simulation du circuit imprimé)
-* Mettre à jour la nomenclature détaillant chaque pièce
-* Effectuer les impressions 3D dans un Fablab (PLA)
+* Etudier les dimensions du SHIELD 
+* Créer la nomenclature avec détail
+* Effectuer les impressions 3D dans un Fablab
 
 # **3-Description de la mission**
 
@@ -26,9 +26,11 @@ La jupe est quasiment inchangée (suppression des bosses, ajout d'un trou).
 ![Jupe](https://github.com/willypmt/SCAO/blob/master/Images/jupe.png)
 Le top et logo ont été légèrement agrandis de façon à se connecter au MKR WIFI. 
 ![Top+Logo](https://github.com/willypmt/SCAO/blob/master/Images/top.png)
-La batterie est maintenant positionnée à la verticale sur la jupe, le système de maintien est constitué d'un calage à travers une fente dans le SHIELD et d'une équerre avec un collier de serrage. 
+La batterie est laissé à l'horizontal sur le shield, le système de maintien est constitué de deux sangles de serrage passant à travers deux fentes dans le SHIELD. 
 ![Vue principale](https://github.com/willypmt/SCAO/blob/master/Images/Assemblage_f_wifi.png)
 Les entretoises rondes seront imprimées avec un diamètre extérieur de 4mm pour ne pas entrer en contact avec les connecteurs Arduino.
+![Vue principale](https://github.com/willypmt/SCAO/blob/master/Images/Assemblage_f_wifi3.png)
+![Vue principale](https://github.com/willypmt/SCAO/blob/master/Images/Assemblage_f_wifi4.png)
 
 ## Nomenclature
 
