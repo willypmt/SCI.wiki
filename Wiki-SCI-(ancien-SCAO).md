@@ -36,7 +36,7 @@ Les entretoises rondes seront imprimées avec un diamètre extérieur de 4mm pou
 
 |REP|Qty|Designation|Matière|Founisseur|Reference|
 |---|---|---|---|---|---|
-||1|Assemblage Wifi||||
+|I|1|Assemblage Wifi||||
 |2|1|PCB||Achat||
 |3|1|MKR1010||Achat||
 |4|1|Batterie|LiPo|Conrad|1890528|
@@ -57,11 +57,9 @@ Les entretoises rondes seront imprimées avec un diamètre extérieur de 4mm pou
 |19|1|Connexion "masse mécanique"||Magasin||
 |20|1|Couvercle|Inox|Achat||
 |21|8|Entretoise Øint=2,2 Øext=4|PLA|FABLAB|Entretoise.stl|
-|22|6|Ecrou M2|Inox A2|Bricovis|ECRHU02A2|
-|23|2|Vis TC M2x6|Inox A2|Bricovis|TC02/006A2|
-|24|1|Equerre|PLA|FABLAB|Entretoise.stl|
-|25|1|Collier de serrage|Nylon|Bricovis|COLSER02.6/200NYLN|
-|26|1|Câble micro USB| |Achat| |
+|22|4|Ecrou M2|Inox A2|Bricovis|ECRHU02A2|
+|23|2|Collier de serrage|Nylon|Bricovis|COLSER02.6/200NYLN|
+|24|1|Câble micro USB| |Achat| |
 
 ## Fichiers créés ou modifiés 
 
@@ -81,3 +79,5 @@ Plans.dxf :
 * MKR1010-shield.scad
 * top.scad
 * visserie.scad
+* Cable T.scad
+* Sangle.scad
