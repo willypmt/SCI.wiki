@@ -51,7 +51,7 @@ Les entretoises rondes seront imprimées avec un diamètre extérieur de 4mm pou
 |11|6|Rondelle M3 ep=0.5|Nylon|Bricovis|RON03.2/007/0.5NYL|
 |12|1|Isolateur ep=2|ONYX|Blue Lab44|isolateur-433-v2.stl|
 |13|2|Entretoise M3x5|Acier zingué|Bricovis|ENTH03/005FFZN|
-|14|10|Vis à tête ronde fendue M3X6|Acier zingué|Bricovis|ENTH03/008FFZN|
+|14|10|Vis à tête ronde fendue M3X6|Acier zingué|Bricovis|TC03/006ZN|
 |15|6|Entretoise mâle M3x5|Acier zingué|Bricovis|ENTH03/005MFZN|
 |16|1|Entretoise de fixation ep=10|ALU|Olivier-Usinage|ent-fixation.dxf|
 |17|2|thermomètre digital||Conrad|DS18B20|
